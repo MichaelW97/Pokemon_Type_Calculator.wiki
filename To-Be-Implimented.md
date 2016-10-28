@@ -1,3 +1,10 @@
+Needs improving:
+
+    [C#]
+        Offensive score needs more meaning
+        UI (I don't know good UI)
+        wiki infomation
+
 Form + functionality for:
 
     [C#]
