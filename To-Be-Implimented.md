@@ -3,7 +3,7 @@ Needs improving:
     [C#]
         Offensive score needs more meaning
         UI (I don't know good UI)
-        wiki infomation
+        wiki information
 
 Form + functionality for:
 
