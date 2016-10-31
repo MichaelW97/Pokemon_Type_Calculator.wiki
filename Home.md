@@ -1,46 +1,13 @@
 Welcome to the Pokemon_Type_Calculator wiki!
 
-Completed:
+This project is very much a WIP and (honestly) is not the most elegant GH repo. This is a 'learn as you go' project for the contributors, most of which have little/no experience in any of this. That being said we will happily accept new contributors. 
 
-    Defensive dual type calculator                                              [done]
-    Offensive dual type calculator                                              [done]
+The wiki is organised mainly for allowing every one to see what needs to be done and where things are going with certain aspect of the project. 
 
-Needs improving:
+'Finished Stuff' is for anything that is currently part of the newest release. Also includes what is in a pull request and what is in testing. 
 
-    Offensive score needs more meaning                                          [C#]
-    UI (I don't know good UI)                                                   [C#]
-    Notes for Furter implementation                                             [text]
+'Form hierarchy' is for allowing the programmers to understand how to project will end up looking. Will include more info as time goes on.
 
-Needs to be done:
+'to be done' includes everything that needs to be done at some point. Will include more detail and more points as time goes on. 
 
-    Form + functionality for:
-        Two pokemon's type coverage + score                                     [C#]
-        Raw Type Table                                                          [C#]
-        Every type combo output at once                                         [C#]
-        
-    Functionality for:
-        Calculating pokemon stats at each level/ev/iv                           [C#]
-        
-    A DB or class file with all pokemon                                         [A DB or sheet compatible with C#]
-        Needs to have:
-            Name                                                                  
-            Types
-                If single type, the second type has to be set to "Null"
-                different types across different region if applicable
-            Base stats
-            Move list
-            Also based on region
-                the 'first' move set should be the most currrent
-                the others named based on what gen that moveset is from
-                this can be left out, depends on who does it
-             Locationas across different regions
-        Is either a C# class file or a DB easily read by C# 
-        Is correct (duh)
-
-Road Map:
-
-    All pokemon added (in project or in DB)
-    Will claculate a team based on users prefrences
-    Type analysis
-    Pokemon analysis
-    Pokemon Maps with locations overlayed
+'To Be Done (quick version)' is simply a cut down version of the previous wiki page. 
