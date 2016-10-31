@@ -8,6 +8,6 @@ The wiki is organised mainly for allowing every one to see what needs to be done
 
 'Form hierarchy' is for allowing the programmers to understand how to project will end up looking. Will include more info as time goes on.
 
-'to be done' includes everything that needs to be done at some point. Will include more detail and more points as time goes on. 
+'To Be Done' includes everything that needs to be done at some point. Will include more detail and more points as time goes on. 
 
 'To Be Done (quick version)' is simply a cut down version of the previous wiki page. 
