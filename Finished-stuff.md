@@ -1,4 +1,4 @@
-[C#]
+APPLICATION SIDE:
 
     In current release
         Defensive dual type calculator
@@ -7,3 +7,10 @@
         ...
     In testing
         ...
+
+INFO/DATA GATHERING:
+
+    ...
+GENERAL/OTHER:
+
+    ...
