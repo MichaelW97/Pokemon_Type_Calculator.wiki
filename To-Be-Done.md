@@ -1,9 +1,10 @@
+APPLICATION SIDE:
+
 Needs improving:
 
     [C#]
         Offensive score needs more meaning
         UI (I don't know good UI)
-        wiki information
 
 Form + functionality for:
 
@@ -28,10 +29,12 @@ Functionality for:
             this will mostly be the formula from the wiki or where ever
             will be implemented into objects library
 
-Information/gathering for:
+INFO/DATA GATHERING SIDE:
+
+DB or other sheet:
 
     [C# compatible data sheet]
-        list of all 'mon
+        list of all 'mons
             Name                                                                  
             Types
                 If single type, the second type has to be set to "Null"
@@ -44,12 +47,27 @@ Information/gathering for:
                 based on current list
                 list for other versions if applicable
             Locations across different regions
+
+GH repo stuff:
+
     [text/wiki]
+        licensing info
+        how to run an effective open-source project
         how to make good UI
-        how to write better code etc
 
+GENERAL/OTHER:
 
-End Goals;
+General project stuff:
+
+    Organise/create roles for people that are actively working on the project
+    Set up some sort of space for the contributors to better communicate   
+    Try to get more people on board to help contribute in any way
+    Set up {social media platform} account
+        static page/account ATM, nothing of note really has happened so dont need to post anything
+    
+
+END GOALS FOR PROJECT:
+
 will be able to give user all relevant information about every 'mon/type/move/ability etc.
 will provide user with the ability to calculate any dual typing/team typing/'core' typing.
 will provide user with a simple (single number calculation) and complex (provides typing charts + weakness/resistances) analysis of two partner 'mon based on type coverage.
