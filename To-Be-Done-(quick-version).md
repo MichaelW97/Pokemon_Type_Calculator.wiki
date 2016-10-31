@@ -11,3 +11,8 @@ Info/data gathering:
     Licensing info
     How to organise/run an effective open-source software
     
+General/Other:
+
+    Organise contributors communication methods and roles/titles
+    Recruit people
+    Set up social media pages
