@@ -68,7 +68,7 @@ General project stuff:
 
 END GOALS FOR PROJECT:
 
-will be able to give user all relevant information about every 'mon/type/move/ability etc.
-will provide user with the ability to calculate any dual typing/team typing/'core' typing.
-will provide user with a simple (single number calculation) and complex (provides typing charts + weakness/resistances) analysis of two partner 'mon based on type coverage.
-will provide user a means to create a full team and get a typing charts for all 'mons.
+    will be able to give user all relevant information about every 'mon/type/move/ability etc.
+    will provide user with the ability to calculate any dual typing/team typing/'core' typing.
+    will provide user with a simple (single number calculation) and complex (provides typing charts +     weakness/resistances) analysis of two partner 'mon based on type coverage.
+    will provide user a means to create a full team and get a typing charts for all 'mons.
