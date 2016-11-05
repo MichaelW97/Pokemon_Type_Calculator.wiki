@@ -1,4 +1,4 @@
-APPLICATION SIDE:
+#APPLICATION SIDE:
 
     In current release
         Defensive dual type calculator
@@ -8,9 +8,9 @@ APPLICATION SIDE:
     In testing
         ...
 
-INFO/DATA GATHERING:
+#INFO/DATA GATHERING:
 
     ...
-GENERAL/OTHER:
+#GENERAL/OTHER:
 
     ...
