@@ -1,7 +1,6 @@
-In a sort of layed out fashion the form hierarchy:
+#.
 
-Splash[form]
-
+    Splash[form]
     Utility[group box]
         Defensive dual calc[button->form]
         Offensive dual calc[button->form]
