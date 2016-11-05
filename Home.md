@@ -1,6 +1,6 @@
 Welcome to the Pokemon_Type_Calculator wiki!
 
-This project is very much a WIP and (honestly) is not the most elegant GH repo. This is a 'learn as you go' project for the contributors, most of which have little/no experience in any of this. That being said we will happily accept new contributors. 
+This project is very much a WIP and (honestly) is not the most elegant GH repo. This is a "learn as you go" project for the contributors, most of which have little/no experience in any of this. That being said we will happily accept new contributors. 
 
 The wiki is organised mainly for allowing every one to see what needs to be done and where things are going with certain aspect of the project. 
 
