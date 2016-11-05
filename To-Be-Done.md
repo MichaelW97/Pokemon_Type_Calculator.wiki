@@ -53,6 +53,7 @@ GH repo stuff:
         licensing info
         how to run an effective open-source project
         how to make good UI
+        reformat/learn markdown and make it all look prett
 
 GENERAL/OTHER:
 
@@ -61,7 +62,6 @@ General project stuff:
     Organise/create roles for people that are actively working on the project
     Set up some sort of space for the contributors to better communicate   
     Try to get more people on board to help contribute in any way
-    re-format wiki/learn markdown
     Set up {social media platform} account
         static page/account ATM, nothing of note really has happened so dont need to post anything
     
