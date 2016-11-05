@@ -1,11 +1,11 @@
-APPLICATION SIDE:
+#APPLICATION SIDE:
 
-Needs improving:
+##Needs improving:
 
     [C#]
         UI (I don't know good UI)
 
-Form + functionality for:
+##Form + functionality for:
 
     [C#]
         Two 'mons type coverage
@@ -21,16 +21,16 @@ Form + functionality for:
             gives rating for each type
             will eventually include a link to 'mon with type and type analysis + move list + other generic non-stats info
 
-Functionality for:
+##Functionality for:
 
     [C#]
         Calculating 'mon stats at each level/ev/iv
             this will mostly be the formula from the wiki or where ever
             will be implemented into objects library
 
-INFO/DATA GATHERING SIDE:
+#INFO/DATA GATHERING SIDE:
 
-DB or other sheet:
+##DB or other sheet:
 
     [C# compatible data sheet]
         list of all 'mons
@@ -47,7 +47,7 @@ DB or other sheet:
                 list for other versions if applicable
             Locations across different regions
 
-GH repo stuff:
+##GH repo stuff:
 
     [text/wiki]
         licensing info
@@ -55,18 +55,19 @@ GH repo stuff:
         how to make good UI
         reformat/learn markdown and make it all look prett
 
-GENERAL/OTHER:
+#GENERAL/OTHER:
 
-General project stuff:
+##General project stuff:
 
     Organise/create roles for people that are actively working on the project
     Set up some sort of space for the contributors to better communicate   
     Try to get more people on board to help contribute in any way
     Set up {social media platform} account
         static page/account ATM, nothing of note really has happened so dont need to post anything
+    think of other things to add to project
     
 
-END GOALS FOR PROJECT:
+#END GOALS FOR PROJECT:
 
     will be able to give user all relevant information about every 'mon/type/move/ability etc.
     will provide user with the ability to calculate any dual typing/team typing/'core' typing.
