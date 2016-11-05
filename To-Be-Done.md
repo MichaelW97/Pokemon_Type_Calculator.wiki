@@ -3,7 +3,6 @@ APPLICATION SIDE:
 Needs improving:
 
     [C#]
-        Offensive score needs more meaning
         UI (I don't know good UI)
 
 Form + functionality for:
@@ -62,6 +61,7 @@ General project stuff:
     Organise/create roles for people that are actively working on the project
     Set up some sort of space for the contributors to better communicate   
     Try to get more people on board to help contribute in any way
+    re-format wiki/learn markdown
     Set up {social media platform} account
         static page/account ATM, nothing of note really has happened so dont need to post anything
     
