@@ -4,6 +4,7 @@ Application side:
     All type combo's + multi 'mon type combo comparison
     Raw type table
     Calculating 'mons stats @ each level/EV/IV
+    Full team typing
 
 Info/data gathering:
 
