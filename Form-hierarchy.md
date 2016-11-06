@@ -54,4 +54,5 @@ sort of written like a C# class
 
 
 In text
+
 App opens with splash page. On page, three group boxes with buttons in them to open new forms with specific functionality. Two links to GH repo and infopage at bottom. Each button press will open new instance, NOT DELETING OLD INSTANCE, of a form. User can close forms with system's 'x' button and close the app by pressing 'x' on splash page.
